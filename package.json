@@ -1,0 +1,17 @@
+{
+  "name": "redam-website",
+  "version": "1.0.0",
+  "description": "Re:dam - 흐트러진 리듬을 다시 담다. 한의학 기반의 루틴 회복 솔루션 플랫폼",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "wellness",
+    "routine",
+    "korean-medicine",
+    "health"
+  ],
+  "author": "Re:dam",
+  "license": "MIT"
+}
